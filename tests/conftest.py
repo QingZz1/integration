@@ -1,4 +1,5 @@
 """Set up some common test helper things."""
+
 # pytest: disable=protected-access
 import asyncio
 from dataclasses import asdict
@@ -7,7 +8,8 @@ import json
 import logging
 import os
 from pathlib import Path
-from typing import Any, Generator
+from typing import Any
+from collections.abc import Generator
 from unittest.mock import AsyncMock, MagicMock, patch
 
 from aiogithubapi import GitHub, GitHubAPI
